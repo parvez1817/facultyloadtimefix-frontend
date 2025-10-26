@@ -7,4 +7,5 @@ export function cn(...inputs: ClassValue[]) {
 
 export const API_URL = process.env.NODE_ENV === 'development' 
   ? 'http://localhost:5000' 
-  : 'https://faculty-backend-1zre.onrender.com';
+  : 'https://facultyloadtimefix-backend.onrender.com';
+  
